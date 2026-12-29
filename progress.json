@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:16:07.148Z",
+  "generated_at": "2026-12-29T11:24:43.973Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -716,6 +716,19 @@
       "last_pushed_at": "2026-12-29T11:16:05.931Z",
       "language": "python",
       "lines": 5
+    },
+    "intuition:odd-one-out": {
+      "kind": "intuition",
+      "id": "odd-one-out",
+      "title": "Odd one out",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/odd-one-out",
+      "path": "intuition/odd-one-out-odd-one-out",
+      "first_solved_at": "2026-12-29T11:24:42.722Z",
+      "last_pushed_at": "2026-12-29T11:24:42.722Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
