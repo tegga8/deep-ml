@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**64** solved · 29 problems · 0 labs · 19 math · 16 intuition
+**65** solved · 29 problems · 0 labs · 19 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -84,6 +84,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-29 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-30 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-29 | [solution](intuition/the-billionaire-the-billionaire) |
+| [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-30 | [solution](intuition/the-shadow-the-shadow) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-29 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-29 | [solution](intuition/who-did-better-who-did-better) |
 
