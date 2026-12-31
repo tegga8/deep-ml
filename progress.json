@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:55:54.764Z",
+  "generated_at": "2026-12-31T10:20:34.892Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -898,6 +898,19 @@
       "last_pushed_at": "2026-12-31T09:55:54.128Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:king-minus-man": {
+      "kind": "intuition",
+      "id": "king-minus-man",
+      "title": "King − man + woman",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/king-minus-man",
+      "path": "intuition/king-minus-man-king-man-woman",
+      "first_solved_at": "2026-12-31T10:20:33.954Z",
+      "last_pushed_at": "2026-12-31T10:20:33.954Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
